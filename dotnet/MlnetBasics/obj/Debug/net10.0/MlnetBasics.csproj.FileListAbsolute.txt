@@ -1,0 +1,14 @@
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\bin\Debug\net10.0\MlnetBasics.exe
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\bin\Debug\net10.0\MlnetBasics.deps.json
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\bin\Debug\net10.0\MlnetBasics.runtimeconfig.json
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\bin\Debug\net10.0\MlnetBasics.dll
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\bin\Debug\net10.0\MlnetBasics.pdb
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\obj\Debug\net10.0\MlnetBasics.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\obj\Debug\net10.0\MlnetBasics.AssemblyInfoInputs.cache
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\obj\Debug\net10.0\MlnetBasics.AssemblyInfo.cs
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\obj\Debug\net10.0\MlnetBasics.csproj.CoreCompileInputs.cache
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\obj\Debug\net10.0\MlnetBasics.dll
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\obj\Debug\net10.0\refint\MlnetBasics.dll
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\obj\Debug\net10.0\MlnetBasics.pdb
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\obj\Debug\net10.0\MlnetBasics.genruntimeconfig.cache
+D:\Mandar\MissionAIML\Repo\ai-ml-pro-track\dotnet\MlnetBasics\obj\Debug\net10.0\ref\MlnetBasics.dll

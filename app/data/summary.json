@@ -1,0 +1,22 @@
+{
+  "rows": 4,
+  "cols": 4,
+  "na_counts": {
+    "id": 0,
+    "quantity": 0,
+    "price": 0,
+    "price_per_unit": 0
+  },
+  "numeric_means": {
+    "id": 2.5,
+    "quantity": 2.75,
+    "price": 81.125,
+    "price_per_unit": 47.025
+  },
+  "columns": [
+    "id",
+    "quantity",
+    "price",
+    "price_per_unit"
+  ]
+}
